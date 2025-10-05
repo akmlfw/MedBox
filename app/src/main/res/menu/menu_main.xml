@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_dashboard"
+        android:title="Dashboard" />
+    <item
+        android:id="@+id/menu_record_minum_obat"
+        android:title="Record Pasien" />
+    <item
+        android:id="@+id/menu_tts"
+        android:title="Atur Nama Obat" />
+    <item
+        android:id="@+id/menu_atur_jadwal"
+        android:title="Atur Jadwal Obat" />
+    <item
+        android:id="@+id/menu_logout"
+        android:title="Logout" />
+</menu>

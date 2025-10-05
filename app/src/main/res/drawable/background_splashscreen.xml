@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Background biru terang -->
+    <item android:drawable="@android:color/holo_blue_light" />
+
+    <!-- Logo di tengah dan diperkecil -->
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/logo_splash"
+            android:width="120dp"
+            android:height="120dp" />
+    </item>
+
+</layer-list>

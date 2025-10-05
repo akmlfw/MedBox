@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "79215393982",
+    "firebase_url": "https://medbox-a8f29-default-rtdb.firebaseio.com",
+    "project_id": "medbox-a8f29",
+    "storage_bucket": "medbox-a8f29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79215393982:android:25b85ba615e47474a3f2ef",
+        "android_client_info": {
+          "package_name": "com.akmlf.medbox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv4ky5RMJsCJUz9sGTk3qwupnQ19OgWGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79215393982:android:e49f4bdb045fe9baa3f2ef",
+        "android_client_info": {
+          "package_name": "com.fajarcode.medbox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv4ky5RMJsCJUz9sGTk3qwupnQ19OgWGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
